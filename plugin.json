@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "brandon.slack",
+	"version": "0.1.1",
+	"title": "Slack Notifications",
+	"description": "Show unread Slack messages in the top-right bar next to your name, preview them in a popover, and click to jump straight into Slack.",
+	"icon": "chat",
+	"requires": ["pi.chrome", "pi.preferences"]
+}
